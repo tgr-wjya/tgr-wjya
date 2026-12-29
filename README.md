@@ -3,6 +3,7 @@ backend engineer. i love tools with smooth dx
 
 ## projects
 
+- [edutransit-gis](https://github.com/tgr-wjya/edutransit-gis) ([live](https://edutransit.tegarwk.dev)) — webgis + spatial ml for jabodetabek campuses. python pipeline (spatial cv, scikit-learn), pure typescript random forest in the browser (<0.1ms), maplibre gl, cloudflare workers.
 - [status-api](https://github.com/tgr-wjya/docker-mastery2) — minimal status api, maximum infrastructure: 
 dockerfile, azure container registry, container apps, and a full github actions CI/CD pipeline. written from scratch.
 - [guestbook-api](https://github.com/tgr-wjya/guestbook-api) — in-memory rest api. rate limiting, 
